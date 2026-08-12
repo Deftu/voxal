@@ -17,7 +17,7 @@ dependencies {
 
 tasks {
     named<Jar>("jar") {
-        from(rootProject.file("LICENSE"))
+        from(rootProject.file("LICENSE.md"))
 
         manifest {
             attributes["Implementation-Version"] = version
