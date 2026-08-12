@@ -1,13 +1,13 @@
 ## IntelliJ IDEA ##
 /.idea/
-/out/
-/classes/
-/*.iml
+**/out/
+**/classes/
+*.iml
 
 ## Eclipse ##
 /eclipse/
-/bin/
-/*.launch
+**/bin/
+*.launch
 /.settings/
 /.metadata
 /.classpath
@@ -23,10 +23,14 @@
 ## Gradle ##
 **/build/
 **/.gradle/
+**/.kotlin/
+/local.properties
+
+## Docs ##
+/docs/
 
 ## Other ##
-/.kotlin/
 **/run/
-/.DS_Store
+.DS_Store
 Thumbs.db
 *.log
